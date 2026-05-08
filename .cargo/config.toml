@@ -1,0 +1,5 @@
+[build]
+# solana-sbpf's JIT module is gated on `target_arch = "x86_64"`. Force the
+# build target so the tool compiles (and produces x86 bytes) on Apple
+# Silicon hosts; the resulting binary runs via Rosetta.
+target = "x86_64-apple-darwin"
